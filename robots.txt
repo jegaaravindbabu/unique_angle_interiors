@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uniqueanglearchitecture.com/sitemap.xml
